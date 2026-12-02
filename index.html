@@ -2,415 +2,839 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071522">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>SHAHEEN GLOBAL | Education, Careers & Global Opportunities</title>
+<title>SHAHEEN GLOBAL | SHAHEEN EMPIRE — Knowledge, Guides & Opportunities</title>
 
-  <meta name="description" content="Explore practical guides on global education, scholarships, careers, digital services, travel preparation and business with SHAHEEN GLOBAL by SHAHEEN EMPIRE.">
+<meta name="description" content="Explore SHAHEEN GLOBAL by SHAHEEN EMPIRE: practical guides on education, careers, digital life, global opportunities, business and everyday life.">
+<meta name="keywords" content="SHAHEEN EMPIRE, SHAHEEN GLOBAL, education guides, career advice, digital skills, global opportunities, business guides">
+<meta name="author" content="SHAHEEN EMPIRE">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#07111f">
 
-  <meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://shaheenempire-official.github.io/shaheen-global/">
 
-  <link rel="canonical" href="https://shaheenempire-official.github.io/shaheen-global/">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SHAHEEN GLOBAL — by SHAHEEN EMPIRE">
+<meta property="og:description" content="Discover useful guides, knowledge and opportunities for a connected world.">
+<meta property="og:url" content="https://shaheenempire-official.github.io/shaheen-global/">
+<meta property="og:site_name" content="SHAHEEN GLOBAL">
 
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="SHAHEEN GLOBAL">
-  <meta property="og:title" content="SHAHEEN GLOBAL | Explore Global Opportunities">
-  <meta property="og:description" content="Practical information for education, careers, digital life and global opportunities.">
-  <meta property="og:url" content="https://shaheenempire-official.github.io/shaheen-global/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SHAHEEN GLOBAL">
+<meta name="twitter:description" content="Knowledge, practical guides and opportunities by SHAHEEN EMPIRE.">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "SHAHEEN GLOBAL",
+  "alternateName": ["SHAHEEN EMPIRE", "Shaheen Empire Global"],
+  "url": "https://shaheenempire-official.github.io/shaheen-global/",
+  "description": "An informational platform publishing practical guides on education, careers, digital life, global opportunities and business.",
+  "parentOrganization": {
     "@type": "Organization",
-    "name": "SHAHEEN GLOBAL",
-    "url": "https://shaheenempire-official.github.io/shaheen-global/",
-    "parentOrganization": {
-      "@type": "Organization",
-      "name": "SHAHEEN EMPIRE"
-    }
+    "name": "SHAHEEN EMPIRE"
   }
-  </script>
+}
+</script>
 
-  <script type="module" src="app.js"></script>
+<style>
+:root {
+  --bg:#07111f;
+  --panel:#101e30;
+  --panel2:#14253a;
+  --text:#f2f6fc;
+  --muted:#a9b8ca;
+  --blue:#54a9ff;
+  --cyan:#5de1d0;
+  --line:rgba(255,255,255,.10);
+  --radius:19px;
+  --max:1180px;
+}
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.65;
+}
+a {color:inherit;text-decoration:none}
+button,input,textarea {font:inherit}
+button {cursor:pointer}
+.container {width:min(var(--max),92%);margin:auto}
+header {
+  position:sticky;top:0;z-index:20;
+  background:rgba(7,17,31,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav {
+  min-height:76px;display:flex;align-items:center;
+  justify-content:space-between;gap:18px;
+}
+.brand {display:flex;align-items:center;gap:11px;font-weight:800}
+.logo {
+  width:43px;height:43px;border-radius:14px;
+  display:grid;place-items:center;
+  color:#06121e;background:linear-gradient(135deg,var(--cyan),var(--blue));
+  font-size:21px;font-weight:900;
+}
+.brand small {display:block;color:var(--muted);font-size:10px;letter-spacing:2px}
+nav {display:flex;align-items:center;gap:21px}
+nav a {font-size:14px;color:var(--muted)}
+nav a:hover,nav a.active {color:var(--cyan)}
+.nav-actions {display:flex;align-items:center;gap:9px}
+.btn {
+  border:0;border-radius:12px;padding:11px 17px;
+  font-weight:700;background:linear-gradient(120deg,var(--cyan),var(--blue));
+  color:#06121e;
+}
+.btn.secondary {
+  background:var(--panel2);color:var(--text);
+  border:1px solid var(--line);
+}
+.menu-btn {display:none}
+.hero {padding:83px 0 65px}
+.hero-grid {
+  display:grid;grid-template-columns:1.25fr .75fr;
+  align-items:center;gap:40px;
+}
+.eyebrow {
+  color:var(--cyan);font-size:12px;font-weight:800;
+  letter-spacing:2.5px;text-transform:uppercase;
+}
+h1 {font-size:clamp(38px,6vw,68px);line-height:1.08;margin:16px 0}
+h1 span {color:var(--cyan)}
+.lead {font-size:18px;color:var(--muted);max-width:650px}
+.hero-buttons {display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.hero-art {
+  min-height:300px;border:1px solid var(--line);border-radius:28px;
+  background:radial-gradient(circle at 50% 40%,#174a67 0,#11273e 40%,#0b1728 75%);
+  display:grid;place-items:center;position:relative;overflow:hidden;
+}
+.hero-art:before,.hero-art:after {
+  content:"";position:absolute;border:1px solid rgba(93,225,208,.22);
+  border-radius:50%;width:260px;height:260px;
+}
+.hero-art:after {width:190px;height:190px}
+.falcon {font-size:100px;z-index:1;filter:drop-shadow(0 10px 30px #0008)}
+.section {padding:65px 0}
+.section-head {margin-bottom:27px}
+.section-head h2 {font-size:clamp(27px,4vw,38px);margin:5px 0}
+.section-head p {color:var(--muted);margin:0}
+.grid {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:17px;
+}
+.card {
+  padding:23px;border-radius:var(--radius);
+  border:1px solid var(--line);background:var(--panel);
+  transition:.2s;
+}
+.card:hover {transform:translateY(-4px);border-color:#54a9ff77}
+.card-icon {font-size:27px;margin-bottom:12px}
+.card h3 {margin:4px 0 9px;font-size:19px}
+.card p {color:var(--muted);font-size:14px;margin:0 0 15px}
+.card a {color:var(--cyan);font-weight:700;font-size:14px}
+.search-box {
+  display:flex;gap:10px;margin-top:27px;
+  max-width:620px;padding:8px;border-radius:15px;
+  background:#fff;border:1px solid var(--line);
+}
+.search-box input {
+  min-width:0;flex:1;border:0;outline:0;padding:8px 10px;color:#172438;
+}
+.search-box button {padding:10px 16px}
+.featured {background:#0b192a;border-block:1px solid var(--line)}
+.guide-list {display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.guide {
+  background:var(--panel);border:1px solid var(--line);
+  border-radius:17px;padding:21px;
+}
+.guide .tag {color:var(--cyan);font-size:11px;font-weight:800;text-transform:uppercase}
+.guide h3 {margin:9px 0}
+.guide p {font-size:14px;color:var(--muted)}
+.guide button {
+  background:transparent;border:1px solid var(--line);
+  color:var(--cyan);padding:8px 12px;border-radius:10px;
+}
+.info-panel {
+  padding:30px;border-radius:22px;
+  background:linear-gradient(120deg,#102c42,#102039);
+  border:1px solid var(--line);
+}
+.content-view {display:none;min-height:65vh;padding:55px 0}
+.content-view.show {display:block}
+.content-view h1 {font-size:42px}
+.article {
+  max-width:850px;background:var(--panel);
+  padding:28px;border:1px solid var(--line);border-radius:20px;
+}
+.article h2 {margin-top:28px}
+.article p,.article li {color:#c1ccda}
+.article a {color:var(--cyan);text-decoration:underline}
+footer {
+  margin-top:65px;border-top:1px solid var(--line);
+  padding:42px 0 25px;background:#050d18;
+}
+.footer-grid {display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer p,footer a {color:var(--muted);font-size:14px}
+footer a {display:block;margin:7px 0}
+.footer-bottom {
+  border-top:1px solid var(--line);margin-top:28px;
+  padding-top:18px;color:var(--muted);font-size:12px;
+}
+.modal {
+  display:none;position:fixed;inset:0;z-index:50;
+  background:#000b;align-items:center;justify-content:center;padding:16px;
+}
+.modal.show {display:flex}
+.modal-box {
+  width:min(440px,100%);padding:27px;
+  border-radius:20px;background:#102035;border:1px solid var(--line);
+  position:relative;
+}
+.modal-box input {
+  display:block;width:100%;padding:13px;margin:10px 0;
+  border:1px solid var(--line);border-radius:10px;
+  background:#091625;color:white;outline:none;
+}
+.modal-box button {width:100%;margin-top:10px}
+.close {
+  position:absolute;right:17px;top:12px;
+  background:transparent;color:white;border:0;font-size:25px;
+}
+.status {font-size:13px;color:var(--cyan);min-height:22px}
+.account-area {display:none}
+.account-area.show {display:block}
+.hidden {display:none!important}
+@media(max-width:850px) {
+  nav {
+    display:none;position:absolute;top:76px;left:0;right:0;
+    background:#091625;padding:20px;flex-direction:column;
+    align-items:flex-start;border-bottom:1px solid var(--line);
+  }
+  nav.open {display:flex}
+  .menu-btn {display:block}
+  .hero-grid {grid-template-columns:1fr}
+  .hero-art {min-height:220px}
+  .grid,.guide-list {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px) {
+  .grid,.guide-list,.footer-grid {grid-template-columns:1fr}
+  .hero {padding:55px 0 40px}
+  .hero-art {min-height:190px}
+  .falcon {font-size:75px}
+  .brand small {letter-spacing:1px}
+  .nav-actions .secondary {display:none}
+  .article {padding:19px}
+}
+</style>
 </head>
 
 <body>
 
-<header class="site-header">
-  <a class="brand" href="index.html">
-    <span class="brand-mark">S</span>
-    <span>
-      SHAHEEN <b>GLOBAL</b>
-      <small>BY SHAHEEN EMPIRE</small>
-    </span>
-  </a>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="SHAHEEN GLOBAL home">
+      <span class="logo">S</span>
+      <span>SHAHEEN GLOBAL<small>BY SHAHEEN EMPIRE</small></span>
+    </a>
 
-  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#guides">Guides</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
 
-  <nav id="mainNav">
-    <a href="#explore">Explore</a>
-    <a href="#guides">Guides</a>
-    <a href="about.html">About</a>
-    <button class="nav-login" id="openAuth">Sign in</button>
-  </nav>
+    <div class="nav-actions">
+      <button class="btn secondary" id="accountButton" onclick="openAuth()">Sign in</button>
+      <button class="btn menu-btn secondary" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    </div>
+  </div>
 </header>
 
-<main>
-
-<section class="hero">
-  <div class="hero-copy">
-    <span class="eyebrow">A smarter way to explore what's next</span>
-
-    <h1>
-      Make your next move
-      <em>with confidence.</em>
-    </h1>
-
-    <p>
-      Clear, practical starting points for education, careers,
-      digital services and opportunities around the world.
-    </p>
-
-    <div class="hero-actions">
-      <a class="btn primary" href="#explore">Explore topics ↗</a>
-      <a class="btn secondary" href="#guides">Read useful guides</a>
-    </div>
-
-    <div class="trust-line">
-      ● Independent information · Practical steps · Built for everyone
-    </div>
-  </div>
-
-  <div class="hero-art">
-    <div class="orbit orbit-one"></div>
-    <div class="orbit orbit-two"></div>
-
-    <div class="globe">
-      <div class="globe-lines"></div>
-      <span>SG</span>
-    </div>
-
-    <div class="float-card card-a">
-      🌍 <b>Global perspective</b>
-      <small>Explore beyond borders</small>
-    </div>
-
-    <div class="float-card card-b">
-      ✦ <b>Clear next steps</b>
-      <small>Less confusion, more clarity</small>
-    </div>
-  </div>
-</section>
-
-<section class="search-section">
-  <div class="search-wrap">
-    <span>⌕</span>
-    <input
-      id="siteSearch"
-      type="search"
-      placeholder="Search education, careers, digital services..."
-      aria-label="Search topics"
-    >
-    <button id="searchButton">Search</button>
-  </div>
-  <p id="searchStatus" aria-live="polite">
-    Start with a topic or explore the collections below.
-  </p>
-</section>
-
-<section class="section" id="explore">
-  <div class="section-heading">
-    <div>
-      <span class="eyebrow">Explore the possibilities</span>
-      <h2>Find your starting point</h2>
-    </div>
-    <p>Useful categories for decisions that matter.</p>
-  </div>
-
-  <div class="category-grid">
-
-    <a class="category-card" href="education.html">
-      <span class="cat-icon">🎓</span>
-      <h3>Education</h3>
-      <p>Study pathways, scholarships and learning resources.</p>
-      <span class="card-link">Explore education ↗</span>
-    </a>
-
-    <a class="category-card" href="careers.html">
-      <span class="cat-icon">🧭</span>
-      <h3>Careers</h3>
-      <p>Career planning, job-search preparation and skills.</p>
-      <span class="card-link">Explore careers ↗</span>
-    </a>
-
-    <a class="category-card" href="digital-life.html">
-      <span class="cat-icon">💻</span>
-      <h3>Digital Life</h3>
-      <p>Online services, privacy basics and useful tools.</p>
-      <span class="card-link">Explore digital life ↗</span>
-    </a>
-
-    <a class="category-card" href="global-living.html">
-      <span class="cat-icon">🌐</span>
-      <h3>Global Living</h3>
-      <p>Preparation guides for travel and living abroad.</p>
-      <span class="card-link">Explore global living ↗</span>
-    </a>
-
-    <a class="category-card" href="business.html">
-      <span class="cat-icon">📈</span>
-      <h3>Business</h3>
-      <p>Foundations for ideas, planning and digital projects.</p>
-      <span class="card-link">Explore business ↗</span>
-    </a>
-
-    <a class="category-card" href="everyday-guides.html">
-      <span class="cat-icon">✨</span>
-      <h3>Everyday Guides</h3>
-      <p>Simple explanations for common real-world tasks.</p>
-      <span class="card-link">Explore guides ↗</span>
-    </a>
-
-  </div>
-</section>
-
-<section class="feature-band" id="guides">
-
-  <div class="section-heading">
-    <div>
-      <span class="eyebrow">The knowledge hub</span>
-      <h2>Helpful guides, made clearer</h2>
-    </div>
-    <a class="text-link" href="everyday-guides.html">View all guides ↗</a>
-  </div>
-
-  <div class="guide-grid" id="guideGrid">
-
-    <article class="guide-card"
-      data-search="scholarship education study application documents">
-
-      <div class="guide-image image-education">🎓</div>
-
-      <div class="guide-body">
-        <span class="tag">EDUCATION</span>
-        <h3>Prepare for a scholarship application</h3>
-        <p>
-          A practical checklist of documents, deadlines
-          and questions to verify before applying.
+<main id="homeView">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Knowledge • Ideas • Opportunities</div>
+        <h1>Explore a world of <span>possibilities.</span></h1>
+        <p class="lead">
+          Practical knowledge for education, careers, digital life,
+          business and everyday decisions. Discover useful information
+          with SHAHEEN GLOBAL.
         </p>
-        <a href="education.html">Read the guide ↗</a>
+        <div class="hero-buttons">
+          <a class="btn" href="#explore">Explore topics →</a>
+          <a class="btn secondary" href="#about">Discover our mission</a>
+        </div>
+
+        <div class="search-box">
+          <input id="searchInput" type="search"
+            placeholder="Search guides and topics..." aria-label="Search guides">
+          <button class="btn" onclick="searchGuides()">Search</button>
+        </div>
       </div>
-    </article>
 
-    <article class="guide-card"
-      data-search="career skills resume job interview">
-
-      <div class="guide-image image-career">🧭</div>
-
-      <div class="guide-body">
-        <span class="tag">CAREERS</span>
-        <h3>Build a stronger career plan</h3>
-        <p>
-          Turn a broad career goal into manageable
-          research and learning steps.
-        </p>
-        <a href="careers.html">Read the guide ↗</a>
+      <div class="hero-art" aria-label="SHAHEEN GLOBAL brand illustration">
+        <div class="falcon">🦅</div>
       </div>
-    </article>
-
-    <article class="guide-card"
-      data-search="digital privacy account security online">
-
-      <div class="guide-image image-digital">🔐</div>
-
-      <div class="guide-body">
-        <span class="tag">DIGITAL LIFE</span>
-        <h3>Improve your everyday online safety</h3>
-        <p>
-          Understand account security, privacy settings
-          and safer digital habits.
-        </p>
-        <a href="digital-life.html">Read the guide ↗</a>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<section class="section country-section">
-
-  <div class="country-copy">
-    <span class="eyebrow">Think globally</span>
-
-    <h2>
-      Different places.
-      <em>Different pathways.</em>
-    </h2>
-
-    <p>
-      Rules, eligibility and opportunities vary by country.
-      Always confirm important details with the official
-      authority before making a decision.
-    </p>
-
-    <a class="btn secondary" href="global-living.html">
-      Explore global living
-    </a>
-  </div>
-
-  <div class="country-panel">
-    <div class="country-globe">🌍</div>
-
-    <div class="country-note">
-      <b>Research before you decide</b>
-      <p>
-        Compare official requirements, costs, timelines
-        and eligibility—not just headlines.
-      </p>
     </div>
+  </section>
 
-    <div class="country-pills">
-      <span>Education</span>
-      <span>Work</span>
-      <span>Travel</span>
-      <span>Digital services</span>
+  <section class="section" id="explore">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Explore our platform</div>
+        <h2>Knowledge for every direction.</h2>
+        <p>Browse topics and discover useful starting points.</p>
+      </div>
+
+      <div class="grid" id="categoryGrid">
+        <article class="card" data-search="education scholarships schools learning students">
+          <div class="card-icon">🎓</div>
+          <h3>Education</h3>
+          <p>Learning resources, study planning, scholarships and education pathways.</p>
+          <a href="#education">Explore education →</a>
+        </article>
+
+        <article class="card" data-search="careers jobs skills cv interview professional work">
+          <div class="card-icon">💼</div>
+          <h3>Careers</h3>
+          <p>Career exploration, workplace skills, CV preparation and professional growth.</p>
+          <a href="#careers">Explore careers →</a>
+        </article>
+
+        <article class="card" data-search="digital life internet technology online safety tools">
+          <div class="card-icon">🌐</div>
+          <h3>Digital Life</h3>
+          <p>Digital skills, online safety, useful technology and responsible internet use.</p>
+          <a href="#digital-life">Explore digital life →</a>
+        </article>
+
+        <article class="card" data-search="global living travel culture preparation countries">
+          <div class="card-icon">🌍</div>
+          <h3>Global Living</h3>
+          <p>General information about cultures, travel preparation and living abroad.</p>
+          <a href="#global-living">Explore global living →</a>
+        </article>
+
+        <article class="card" data-search="business entrepreneurship planning ideas finance">
+          <div class="card-icon">🚀</div>
+          <h3>Business</h3>
+          <p>Business basics, entrepreneurship, planning and responsible growth.</p>
+          <a href="#business">Explore business →</a>
+        </article>
+
+        <article class="card" data-search="everyday guides practical life decisions productivity">
+          <div class="card-icon">🧭</div>
+          <h3>Everyday Guides</h3>
+          <p>Clear explanations and practical guides for everyday questions.</p>
+          <a href="#everyday-guides">Explore guides →</a>
+        </article>
+      </div>
+      <p id="searchStatus" class="status" aria-live="polite"></p>
     </div>
-  </div>
+  </section>
 
-</section>
+  <section class="section featured" id="guides">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Start learning</div>
+        <h2>Featured guides</h2>
+        <p>Introductory guides to help you get started.</p>
+      </div>
 
-<section class="newsletter" id="about">
+      <div class="guide-list" id="guideList">
+        <article class="guide" data-search="study plan education learning">
+          <span class="tag">Education</span>
+          <h3>How to build a practical study plan</h3>
+          <p>Learn how to set clear learning goals, organize study sessions and review progress.</p>
+          <a href="#education"><button>Read topic</button></a>
+        </article>
 
-  <div>
-    <span class="eyebrow">About SHAHEEN GLOBAL</span>
+        <article class="guide" data-search="career skills professional jobs">
+          <span class="tag">Careers</span>
+          <h3>Understanding career-ready skills</h3>
+          <p>Explore communication, problem-solving, digital literacy and lifelong learning.</p>
+          <a href="#careers"><button>Read topic</button></a>
+        </article>
 
-    <h2>
-      Useful information.
-      <em>Better-informed choices.</em>
-    </h2>
+        <article class="guide" data-search="online safety privacy digital">
+          <span class="tag">Digital Life</span>
+          <h3>Everyday online safety basics</h3>
+          <p>Understand passwords, privacy settings, suspicious links and safer browsing.</p>
+          <a href="#digital-life"><button>Read topic</button></a>
+        </article>
+      </div>
+    </div>
+  </section>
 
-    <p>
-      SHAHEEN GLOBAL is an information project by
-      SHAHEEN EMPIRE. Our aim is to make complex topics
-      easier to understand with clear, responsible
-      starting points.
-    </p>
-  </div>
+  <section class="section" id="about">
+    <div class="container">
+      <div class="info-panel">
+        <div class="eyebrow">About the platform</div>
+        <h2>Built to make useful knowledge easier to explore.</h2>
+        <p>
+          SHAHEEN GLOBAL is an informational platform by SHAHEEN EMPIRE.
+          Its goal is to organize clear, practical and accessible information
+          across education, careers, digital life, global living, business
+          and everyday topics.
+        </p>
+        <a class="btn" href="#about-page">Read about us</a>
+      </div>
+    </div>
+  </section>
 
-  <div class="newsletter-card">
-    <div class="newsletter-icon">✦</div>
-    <h3>Save your useful guides</h3>
-    <p>Sign in to keep a personal list of guides you want to revisit.</p>
-    <button class="btn primary" id="openAuth2">
-      Create a free account
-    </button>
-    <small>Your saved list is private to your account.</small>
-  </div>
-
-</section>
-
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Your account</div>
+        <h2>Keep your experience connected.</h2>
+        <p>Create an account to sign in securely. Account features are subject to Firebase setup.</p>
+      </div>
+      <button class="btn" onclick="openAuth()">Create account / Sign in</button>
+    </div>
+  </section>
 </main>
 
-<footer class="site-footer">
-
-  <div class="footer-top">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">S</span>
-      <span>
-        SHAHEEN <b>GLOBAL</b>
-        <small>BY SHAHEEN EMPIRE</small>
-      </span>
-    </a>
-
-    <p>Explore clearly. Decide confidently.</p>
+<!-- Topic and information pages -->
+<section class="content-view" id="contentView">
+  <div class="container">
+    <div class="article">
+      <a href="#home">← Back to home</a>
+      <div id="pageContent"></div>
+    </div>
   </div>
+</section>
 
-  <div class="footer-links">
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="terms.html">Terms</a>
-    <a href="cookies.html">Cookies</a>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#home">
+          <span class="logo">S</span>
+          <span>SHAHEEN GLOBAL<small>BY SHAHEEN EMPIRE</small></span>
+        </a>
+        <p>Knowledge, practical guides and opportunities for a connected world.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <a href="#education">Education</a>
+        <a href="#careers">Careers</a>
+        <a href="#digital-life">Digital Life</a>
+        <a href="#global-living">Global Living</a>
+        <a href="#business">Business</a>
+      </div>
+      <div>
+        <h3>Information</h3>
+        <a href="#about-page">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms</a>
+        <a href="#cookies">Cookie Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © <span id="year"></span> SHAHEEN GLOBAL — A SHAHEEN EMPIRE project.
+      All rights reserved.
+    </div>
   </div>
-
-  <p class="copyright">
-    © <span id="year"></span> SHAHEEN EMPIRE.
-    All rights reserved.
-  </p>
-
 </footer>
 
-<!-- Authentication dialog -->
-<div class="modal-backdrop" id="authModal" hidden>
+<!-- Authentication modal -->
+<div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="modal-box">
+    <button class="close" onclick="closeAuth()" aria-label="Close">×</button>
 
-  <section class="auth-modal" role="dialog" aria-modal="true">
+    <div id="authForms">
+      <h2 id="authTitle">Welcome to SHAHEEN GLOBAL</h2>
+      <p class="status">Sign in or create your account.</p>
 
-    <button class="modal-close" id="closeAuth" aria-label="Close">×</button>
+      <input id="authName" type="text" placeholder="Your name (for new account)" maxlength="70">
+      <input id="authEmail" type="email" placeholder="Email address" autocomplete="email">
+      <input id="authPassword" type="password" placeholder="Password" autocomplete="current-password">
 
-    <span class="eyebrow">YOUR SHAHEEN GLOBAL ACCOUNT</span>
-
-    <h2 id="authTitle">Welcome back</h2>
-
-    <p class="auth-subtitle">
-      Sign in to save guides to your personal list.
-    </p>
-
-    <div class="auth-tabs">
-      <button class="active" data-mode="signin">Sign in</button>
-      <button data-mode="signup">Create account</button>
+      <button class="btn" onclick="emailSignIn()">Sign in</button>
+      <button class="btn secondary" onclick="emailSignUp()">Create account</button>
+      <button class="btn secondary" onclick="googleSignIn()">Continue with Google</button>
+      <button class="btn secondary" onclick="resetPassword()">Reset password</button>
     </div>
 
-    <form id="authForm">
-
-      <label id="nameLabel" hidden>
-        Full name
-        <input id="authName" type="text" autocomplete="name" maxlength="70">
-      </label>
-
-      <label>
-        Email address
-        <input id="authEmail" type="email" autocomplete="email" required>
-      </label>
-
-      <label>
-        Password
-        <input id="authPassword" type="password"
-          autocomplete="current-password" minlength="6" required>
-      </label>
-
-      <button class="btn primary full" type="submit" id="authSubmit">
-        Sign in
-      </button>
-
-    </form>
-
-    <button class="google-btn" id="googleSignIn">
-      <span>G</span> Continue with Google
-    </button>
-
-    <button class="forgot-btn" id="forgotPassword">
-      Forgot password?
-    </button>
-
-    <p class="auth-message" id="authMessage" aria-live="polite"></p>
-
-    <div class="account-panel" id="accountPanel" hidden>
-      <p id="accountEmail"></p>
-      <button class="btn secondary full" id="signOut">Sign out</button>
+    <div id="accountPanel" class="account-area">
+      <h2>Your account</h2>
+      <p id="accountDetails"></p>
+      <button class="btn secondary" onclick="signOutUser()">Sign out</button>
     </div>
-
-    <small>
-      By continuing, you agree to our
-      <a href="terms.html">Terms</a> and
-      <a href="privacy.html">Privacy Policy</a>.
-    </small>
-
-  </section>
+    <p class="status" id="authStatus" aria-live="polite"></p>
+  </div>
 </div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.10.0/firebase-app.js";
+import {
+  getAuth, GoogleAuthProvider, signInWithPopup,
+  signInWithRedirect, getRedirectResult, onAuthStateChanged,
+  createUserWithEmailAndPassword, signInWithEmailAndPassword,
+  sendPasswordResetEmail, signOut, updateProfile
+} from "https://www.gstatic.com/firebasejs/12.10.0/firebase-auth.js";
+import {
+  getDatabase, ref, set, get, serverTimestamp
+} from "https://www.gstatic.com/firebasejs/12.10.0/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyC8yQDEoWfZnV6ac9CIjo25iHdj3TxbOyU",
+  authDomain: "shaheene-global.firebaseapp.com",
+  databaseURL: "https://shaheene-global-default-rtdb.firebaseio.com",
+  projectId: "shaheene-global",
+  storageBucket: "shaheene-global.firebasestorage.app",
+  messagingSenderId: "847133071469",
+  appId: "1:847133071469:web:1c266ad3b5f4c544c54764",
+  measurementId: "G-HQYEJMWPYH"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const database = getDatabase(app);
+const googleProvider = new GoogleAuthProvider();
+
+const $ = (id) => document.getElementById(id);
+
+window.openAuth = () => {
+  $("authModal").classList.add("show");
+  $("authStatus").textContent = "";
+  updateAuthPanel(auth.currentUser);
+};
+window.closeAuth = () => $("authModal").classList.remove("show");
+
+window.emailSignIn = async () => {
+  const email = $("authEmail").value.trim();
+  const password = $("authPassword").value;
+  if (!email || !password) {
+    $("authStatus").textContent = "Enter your email and password.";
+    return;
+  }
+  try {
+    $("authStatus").textContent = "Signing in...";
+    await signInWithEmailAndPassword(auth, email, password);
+    $("authStatus").textContent = "Signed in successfully.";
+    closeAuth();
+  } catch (error) {
+    $("authStatus").textContent = friendlyError(error);
+  }
+};
+
+window.emailSignUp = async () => {
+  const name = $("authName").value.trim();
+  const email = $("authEmail").value.trim();
+  const password = $("authPassword").value;
+
+  if (!name || !email || !password) {
+    $("authStatus").textContent = "Enter your name, email and password.";
+    return;
+  }
+  if (password.length < 6) {
+    $("authStatus").textContent = "Password must contain at least 6 characters.";
+    return;
+  }
+
+  try {
+    $("authStatus").textContent = "Creating account...";
+    const result = await createUserWithEmailAndPassword(auth, email, password);
+    await updateProfile(result.user, { displayName: name });
+    await saveUserProfile(result.user);
+    $("authStatus").textContent = "Account created successfully.";
+    closeAuth();
+  } catch (error) {
+    $("authStatus").textContent = friendlyError(error);
+  }
+};
+
+window.googleSignIn = async () => {
+  try {
+    $("authStatus").textContent = "Connecting to Google...";
+    await signInWithPopup(auth, googleProvider);
+    closeAuth();
+  } catch (error) {
+    if (
+      error.code === "auth/popup-blocked" ||
+      error.code === "auth/popup-closed-by-user" ||
+      error.code === "auth/cancelled-popup-request"
+    ) {
+      try {
+        await signInWithRedirect(auth, googleProvider);
+      } catch (redirectError) {
+        $("authStatus").textContent = friendlyError(redirectError);
+      }
+    } else {
+      $("authStatus").textContent = friendlyError(error);
+    }
+  }
+};
+
+window.resetPassword = async () => {
+  const email = $("authEmail").value.trim();
+  if (!email) {
+    $("authStatus").textContent = "Enter your email address first.";
+    return;
+  }
+  try {
+    await sendPasswordResetEmail(auth, email);
+    $("authStatus").textContent = "Password reset email sent. Check your inbox.";
+  } catch (error) {
+    $("authStatus").textContent = friendlyError(error);
+  }
+};
+
+window.signOutUser = async () => {
+  try {
+    await signOut(auth);
+    $("authStatus").textContent = "You have signed out.";
+    updateAuthPanel(null);
+  } catch (error) {
+    $("authStatus").textContent = friendlyError(error);
+  }
+};
+
+async function saveUserProfile(user) {
+  if (!user) return;
+
+  const profileRef = ref(database, `users/${user.uid}/profile`);
+  const snapshot = await get(profileRef);
+  const previous = snapshot.exists() ? snapshot.val() : {};
+
+  await set(profileRef, {
+    displayName: user.displayName || previous.displayName || "",
+    email: user.email || "",
+    photoURL: user.photoURL || "",
+    provider: user.providerData?.[0]?.providerId || "password",
+    createdAt: previous.createdAt || serverTimestamp(),
+    lastLoginAt: serverTimestamp()
+  });
+}
+
+function updateAuthPanel(user) {
+  if (user) {
+    $("accountButton").textContent = "My account";
+    $("authForms").classList.add("hidden");
+    $("accountPanel").classList.add("show");
+    $("accountDetails").textContent =
+      (user.displayName || "Account") + " — " + (user.email || "");
+  } else {
+    $("accountButton").textContent = "Sign in";
+    $("authForms").classList.remove("hidden");
+    $("accountPanel").classList.remove("show");
+  }
+}
+
+function friendlyError(error) {
+  const messages = {
+    "auth/email-already-in-use": "This email already has an account. Try signing in.",
+    "auth/invalid-email": "Please enter a valid email address.",
+    "auth/weak-password": "Choose a stronger password with at least 6 characters.",
+    "auth/user-not-found": "No account was found for this email.",
+    "auth/wrong-password": "The password is incorrect.",
+    "auth/invalid-credential": "Email or password is incorrect.",
+    "auth/too-many-requests": "Too many attempts. Please try again later.",
+    "auth/unauthorized-domain": "This website domain is not authorized in Firebase.",
+    "auth/operation-not-allowed": "This sign-in method is not enabled in Firebase.",
+    "auth/network-request-failed": "Network error. Check your internet connection."
+  };
+  return messages[error.code] || error.message || "Something went wrong. Please try again.";
+}
+
+onAuthStateChanged(auth, async (user) => {
+  updateAuthPanel(user);
+  if (user) {
+    try {
+      await saveUserProfile(user);
+    } catch (error) {
+      console.error("Profile sync failed:", error);
+    }
+  }
+});
+
+getRedirectResult(auth).catch((error) => {
+  $("authStatus").textContent = friendlyError(error);
+});
+
+// Search
+window.searchGuides = () => {
+  const query = $("searchInput").value.toLowerCase().trim();
+  const items = document.querySelectorAll("[data-search]");
+  let visible = 0;
+
+  items.forEach((item) => {
+    const text = (item.dataset.search + " " + item.innerText).toLowerCase();
+    const match = !query || text.includes(query);
+    item.classList.toggle("hidden", !match);
+    if (match) visible++;
+  });
+
+  $("searchStatus").textContent = query
+    ? `${visible} matching topic(s) found.`
+    : "Showing all topics.";
+};
+
+$("searchInput").addEventListener("keydown", (event) => {
+  if (event.key === "Enter") searchGuides();
+});
+
+// Mobile navigation
+window.toggleMenu = () => $("mainNav").classList.toggle("open");
+document.querySelectorAll("#mainNav a").forEach((link) => {
+  link.addEventListener("click", () => $("mainNav").classList.remove("open"));
+});
+
+// Simple content pages
+const pages = {
+  education: {
+    title: "Education and Learning",
+    intro: "Explore learning methods, education pathways, scholarships and study preparation.",
+    sections: [
+      ["Build a learning plan", "Start with a clear learning goal. Divide a large subject into smaller topics, set realistic study sessions and review what you have learned regularly."],
+      ["Research education options", "Compare institutions using their official websites. Check admission requirements, application dates, tuition information and available student support."],
+      ["Scholarship research", "Read scholarship eligibility rules carefully. Confirm deadlines and required documents directly with the official scholarship provider. Never pay an unknown person who promises guaranteed admission or funding."],
+      ["Keep learning", "Useful learning habits include asking questions, practising skills, reviewing mistakes and using reliable educational resources."]
+    ]
+  },
+  careers: {
+    title: "Careers and Professional Skills",
+    intro: "Understand career exploration, professional skills and responsible job preparation.",
+    sections: [
+      ["Explore career interests", "Learn about different fields and the work people do in them. Consider the skills, education and training that each path may require."],
+      ["Develop useful skills", "Communication, teamwork, problem-solving, digital literacy and time management are useful across many professions."],
+      ["Prepare a CV", "A CV should present accurate information about education, skills, experience and projects. Do not include false qualifications or invented work history."],
+      ["Check opportunities safely", "Use official employer websites and trusted job platforms. Be cautious of offers that request upfront payments or sensitive information."]
+    ]
+  },
+  "digital-life": {
+    title: "Digital Life and Online Safety",
+    intro: "Learn about technology, digital skills, privacy and safer internet use.",
+    sections: [
+      ["Protect your accounts", "Use unique passwords, enable available account security features and never share one-time verification codes."],
+      ["Recognize suspicious messages", "Be careful with unexpected links, urgent payment requests, impersonation and offers that sound too good to be true."],
+      ["Understand privacy", "Review app permissions and privacy settings. Share only the information needed for a service."],
+      ["Build digital skills", "Learn how to use online tools responsibly, evaluate sources and recognize misleading information."]
+    ]
+  },
+  "global-living": {
+    title: "Global Living",
+    intro: "General information for understanding cultures, travel preparation and international living.",
+    sections: [
+      ["Research destinations", "Use official government and destination websites to check current entry requirements, local rules and travel advice."],
+      ["Prepare documents", "Requirements vary by destination. Check official sources for passport validity, visas, insurance and other documents."],
+      ["Learn about local culture", "Research local customs, languages, transport and practical arrangements before travelling."],
+      ["Verify information", "Immigration and travel rules change. Always confirm important details with the relevant official authority."]
+    ]
+  },
+  business: {
+    title: "Business and Entrepreneurship",
+    intro: "Learn basic concepts for planning, understanding customers and building responsible projects.",
+    sections: [
+      ["Understand a problem", "A useful business idea begins with a real problem. Learn who experiences it and what solutions already exist."],
+      ["Research your audience", "Talk to potential customers, study alternatives and test whether people genuinely need the proposed solution."],
+      ["Plan responsibly", "Estimate costs, identify risks and understand the legal requirements that apply to your location and activity."],
+      ["Build trust", "Be transparent about pricing, services, privacy and limitations. Avoid unrealistic promises."]
+    ]
+  },
+  "everyday-guides": {
+    title: "Everyday Guides",
+    intro: "Clear starting points for practical questions and everyday decisions.",
+    sections: [
+      ["Compare information", "Check more than one reliable source before making an important decision."],
+      ["Organize your tasks", "Write down priorities, break larger tasks into smaller steps and review your progress."],
+      ["Use services carefully", "Read terms, privacy information and fees before signing up for a digital service."],
+      ["Keep learning", "Reliable everyday decisions come from asking questions and checking current information."]
+    ]
+  },
+  "about-page": {
+    title: "About SHAHEEN GLOBAL",
+    intro: "SHAHEEN GLOBAL is an informational platform by SHAHEEN EMPIRE.",
+    sections: [
+      ["Our purpose", "We aim to make practical information easier to discover across education, careers, digital life, global living, business and everyday topics."],
+      ["Our approach", "We value clarity, responsible publishing, useful explanations and links to authoritative sources where appropriate."],
+      ["Editorial responsibility", "Information can change. Readers should verify important legal, financial, medical, immigration or other high-impact decisions with qualified and official sources."]
+    ]
+  },
+  contact: {
+    title: "Contact SHAHEEN GLOBAL",
+    intro: "For questions, corrections or feedback, contact the website team using the official contact details published by SHAHEEN EMPIRE.",
+    sections: [
+      ["Contact details", "A monitored contact email address must be added by the website owner before publishing this page."],
+      ["Corrections", "When reporting an issue, include the page title and a clear explanation of the correction."]
+    ]
+  },
+  privacy: {
+    title: "Privacy Policy",
+    intro: "This page describes the intended privacy practices for SHAHEEN GLOBAL. The website owner must review and update it to match the services actually enabled before launch.",
+    sections: [
+      ["Account information", "If Firebase Authentication is enabled, the service may process account information such as email address, display name and authentication identifiers to provide sign-in functionality."],
+      ["Database information", "The website may store a limited account profile in Firebase Realtime Database. Database access must be restricted to the authenticated account owner."],
+      ["Cookies and third-party services", "Firebase and other services may use technologies necessary for their operation. Any analytics or advertising services must be disclosed accurately."],
+      ["Your choices", "Users should be given a clear way to contact the site owner about account or privacy questions. Add the real contact address before launch."]
+    ]
+  },
+  terms: {
+    title: "Terms of Use",
+    intro: "These starter terms must be reviewed and adapted by the website owner before publication.",
+    sections: [
+      ["Informational purpose", "Content is provided for general informational and educational purposes. It is not a substitute for professional advice."],
+      ["Responsible use", "Do not misuse the website, attempt unauthorized access or interfere with its operation."],
+      ["Accuracy", "We aim to provide useful information, but content may change or become outdated. Verify important details with authoritative sources."],
+      ["Contact", "Add the website owner's real contact details before publishing this page."]
+    ]
+  },
+  cookies: {
+    title: "Cookie Policy",
+    intro: "This page should be updated to reflect the cookies and similar technologies actually used on the live website.",
+    sections: [
+      ["Essential technologies", "Some technologies may be necessary for authentication, security and basic website functionality."],
+      ["Analytics and advertising", "If analytics or advertising tools are added, disclose the specific providers and explain the choices available to visitors."],
+      ["Questions", "Add a monitored contact email address for privacy and cookie questions."]
+    ]
+  }
+};
+
+function renderPage() {
+  const slug = location.hash.replace("#", "");
+  const page = pages[slug];
+
+  if (!page) {
+    $("homeView").style.display = "block";
+    $("contentView").classList.remove("show");
+    return;
+  }
+
+  $("homeView").style.display = "none";
+  $("contentView").classList.add("show");
+
+  const sections = page.sections.map(([heading, text]) =>
+    `<section><h2>${escapeHTML(heading)}</h2><p>${escapeHTML(text)}</p></section>`
+  ).join("");
+
+  $("pageContent").innerHTML =
+    `<h1>${escapeHTML(page.title)}</h1><p>${escapeHTML(page.intro)}</p>${sections}`;
+  document.title = `${page.title} | SHAHEEN GLOBAL`;
+  window.scrollTo(0, 0);
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, (char) => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#039;"
+  })[char]);
+}
+
+window.addEventListener("hashchange", renderPage);
+renderPage();
+$("year").textContent = new Date().getFullYear();
+</script>
 
 </body>
 </html>
