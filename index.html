@@ -3,1168 +3,414 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071522">
 
-  <title>SHAHEEN GLOBAL — One World. Every Goal. One Journey.</title>
+  <title>SHAHEEN GLOBAL | Education, Careers & Global Opportunities</title>
 
-  <meta name="description" content="Explore global education, career, relocation, business and digital life guides. Discover trusted resources and build your personal journey with SHAHEEN GLOBAL.">
+  <meta name="description" content="Explore practical guides on global education, scholarships, careers, digital services, travel preparation and business with SHAHEEN GLOBAL by SHAHEEN EMPIRE.">
 
-  <meta name="keywords" content="global education, scholarships, career guides, relocation, business guides, international opportunities">
+  <meta name="robots" content="index, follow, max-image-preview:large">
 
-  <meta name="author" content="SHAHEEN EMPIRE">
-  <meta name="theme-color" content="#081426">
+  <link rel="canonical" href="https://shaheenempire-official.github.io/shaheen-global/">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
-  <meta property="og:title" content="SHAHEEN GLOBAL">
-  <meta property="og:description" content="One World. Every Goal. One Journey.">
   <meta property="og:type" content="website">
-
-  <link rel="canonical" href="https://YOUR-DOMAIN-HERE/">
-
-  <style>
-    :root {
-      --bg: #081426;
-      --panel: #10213a;
-      --panel2: #142943;
-      --text: #f4f7fb;
-      --muted: #a8b6c9;
-      --accent: #36d6bb;
-      --blue: #4d91ff;
-      --border: rgba(255,255,255,.09);
-      --radius: 20px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 85px;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button, input, select {
-      font: inherit;
-    }
-
-    button {
-      cursor: pointer;
-    }
-
-    .container {
-      width: min(1160px, 92%);
-      margin: auto;
-    }
-
-    .topbar {
-      background: #0d2037;
-      border-bottom: 1px solid var(--border);
-      padding: 9px 0;
-      color: var(--muted);
-      font-size: 12px;
-      text-align: center;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(8,20,38,.96);
-      backdrop-filter: blur(15px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
-      min-height: 72px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      font-size: 21px;
-      font-weight: 900;
-      letter-spacing: .5px;
-    }
-
-    .brand span {
-      color: var(--accent);
-    }
-
-    .navlinks {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .navlinks a:hover {
-      color: var(--accent);
-    }
-
-    .menu-btn {
-      display: none;
-      background: var(--panel);
-      border: 1px solid var(--border);
-      color: white;
-      padding: 9px 13px;
-      border-radius: 10px;
-    }
-
-    .hero {
-      padding: 90px 0 65px;
-      background:
-        radial-gradient(ellipse at 80% 10%, rgba(54,214,187,.17), transparent 42%),
-        radial-gradient(ellipse at 10% 50%, rgba(77,145,255,.15), transparent 45%);
-    }
-
-    .eyebrow {
-      display: inline-block;
-      color: var(--accent);
-      background: rgba(54,214,187,.09);
-      border: 1px solid rgba(54,214,187,.23);
-      border-radius: 30px;
-      padding: 7px 13px;
-      font-size: 12px;
-      margin-bottom: 22px;
-    }
-
-    h1 {
-      font-size: clamp(37px, 7vw, 68px);
-      line-height: 1.08;
-      max-width: 850px;
-      letter-spacing: -2px;
-    }
-
-    h1 span {
-      color: var(--accent);
-    }
-
-    .hero p {
-      color: var(--muted);
-      max-width: 650px;
-      margin: 22px 0;
-      font-size: 16px;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 26px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 13px 20px;
-      border-radius: 12px;
-      font-weight: 700;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      color: white;
-    }
-
-    .btn.primary {
-      background: var(--accent);
-      color: #071a24;
-      border-color: var(--accent);
-    }
-
-    .searchbox {
-      margin-top: 38px;
-      max-width: 700px;
-      display: flex;
-      gap: 10px;
-      padding: 9px;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background: #10213a;
-    }
-
-    .searchbox input {
-      min-width: 0;
-      flex: 1;
-      background: transparent;
-      border: 0;
-      outline: 0;
-      padding: 12px;
-      color: white;
-    }
-
-    .searchbox button {
-      border: 0;
-      border-radius: 10px;
-      background: var(--accent);
-      color: #061a22;
-      padding: 0 20px;
-      font-weight: 800;
-    }
-
-    section {
-      padding: 65px 0;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: end;
-      justify-content: space-between;
-      gap: 20px;
-      margin-bottom: 27px;
-    }
-
-    .section-head h2 {
-      font-size: clamp(24px, 4vw, 34px);
-    }
-
-    .section-head p {
-      color: var(--muted);
-      font-size: 13px;
-      margin-top: 6px;
-    }
-
-    .text-link {
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: bold;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 17px;
-    }
-
-    .card {
-      background: linear-gradient(145deg, #142943, #0e1d32);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 23px;
-      transition: .2s;
-      min-width: 0;
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(54,214,187,.45);
-    }
-
-    .icon {
-      font-size: 30px;
-      margin-bottom: 14px;
-    }
-
-    .card h3 {
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: 13px;
-      margin-bottom: 17px;
-    }
-
-    .card .text-link {
-      display: inline-block;
-    }
-
-    .category-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-bottom: 22px;
-    }
-
-    .chip {
-      background: var(--panel);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 30px;
-      padding: 9px 15px;
-      font-size: 12px;
-    }
-
-    .chip.active, .chip:hover {
-      background: rgba(54,214,187,.12);
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-
-    .feature {
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      gap: 30px;
-      align-items: center;
-      padding: 32px;
-      background: linear-gradient(120deg,#112b40,#123044);
-      border: 1px solid var(--border);
-      border-radius: 25px;
-    }
-
-    .feature h2 {
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .feature p {
-      color: var(--muted);
-      margin-bottom: 20px;
-    }
-
-    .feature-art {
-      min-height: 230px;
-      border-radius: 20px;
-      background:
-        radial-gradient(circle at 60% 35%,rgba(54,214,187,.5),transparent 35%),
-        linear-gradient(135deg,#183b53,#0c1d31);
-      display: grid;
-      place-items: center;
-      font-size: 75px;
-    }
-
-    .country {
-      text-align: center;
-      padding: 22px 10px;
-    }
-
-    .country .icon {
-      font-size: 35px;
-    }
-
-    .challenge {
-      background: linear-gradient(135deg,#122c40,#10203a);
-      border: 1px solid var(--border);
-      border-radius: 23px;
-      padding: 28px;
-    }
-
-    .progress {
-      background: #26374b;
-      height: 9px;
-      border-radius: 20px;
-      margin: 17px 0;
-      overflow: hidden;
-    }
-
-    .progress-bar {
-      width: 0;
-      height: 100%;
-      background: var(--accent);
-      transition: .3s;
-    }
-
-    .challenge-list {
-      display: grid;
-      gap: 13px;
-      margin: 22px 0;
-    }
-
-    .challenge-list label {
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      color: var(--muted);
-      cursor: pointer;
-    }
-
-    .challenge-list input {
-      accent-color: var(--accent);
-      width: 17px;
-      height: 17px;
-    }
-
-    .daily-box {
-      padding: 25px;
-      border-radius: 18px;
-      background: linear-gradient(120deg,#173b4c,#10263e);
-      border: 1px solid var(--border);
-    }
-
-    .daily-box h3 {
-      margin-bottom: 10px;
-    }
-
-    .daily-box p {
-      color: var(--muted);
-    }
-
-    .faq {
-      border-bottom: 1px solid var(--border);
-      padding: 17px 0;
-    }
-
-    .faq summary {
-      cursor: pointer;
-      font-weight: bold;
-    }
-
-    .faq p {
-      color: var(--muted);
-      padding-top: 12px;
-      font-size: 14px;
-    }
-
-    .newsletter {
-      background: linear-gradient(120deg,#12354b,#11243b);
-      padding: 35px;
-      border: 1px solid var(--border);
-      border-radius: 23px;
-      text-align: center;
-    }
-
-    .newsletter p {
-      color: var(--muted);
-      margin: 10px auto 20px;
-      max-width: 540px;
-    }
-
-    .newsletter small {
-      color: var(--muted);
-      display: block;
-      margin-top: 10px;
-    }
-
-    footer {
-      background: #06101e;
-      border-top: 1px solid var(--border);
-      padding: 45px 0 20px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 30px;
-    }
-
-    footer p, footer a {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    footer h3 {
-      margin-bottom: 13px;
-      font-size: 15px;
-    }
-
-    footer a {
-      display: block;
-      margin: 8px 0;
-    }
-
-    .copyright {
-      border-top: 1px solid var(--border);
-      padding-top: 20px;
-      margin-top: 30px;
-      text-align: center;
-    }
-
-    .empty {
-      color: var(--muted);
-      padding: 20px;
-      grid-column: 1/-1;
-    }
-
-    @media(max-width:850px) {
-      .grid {
-        grid-template-columns: repeat(2,1fr);
-      }
-
-      .navlinks {
-        display: none;
-        position: absolute;
-        top: 72px;
-        left: 0;
-        right: 0;
-        background: #0b1b30;
-        padding: 20px 5%;
-        flex-direction: column;
-        align-items: start;
-        border-bottom: 1px solid var(--border);
-      }
-
-      .navlinks.open {
-        display: flex;
-      }
-
-      .menu-btn {
-        display: block;
-      }
-
-      .feature {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media(max-width:560px) {
-      .grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding-top: 60px;
-      }
-
-      .section-head {
-        align-items: start;
-        flex-direction: column;
-      }
-
-      .searchbox {
-        flex-direction: column;
-      }
-
-      .searchbox button {
-        padding: 13px;
-      }
-
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .feature {
-        padding: 22px;
-      }
-
-      .newsletter {
-        padding: 25px 17px;
-      }
-    }
-  </style>
+  <meta property="og:site_name" content="SHAHEEN GLOBAL">
+  <meta property="og:title" content="SHAHEEN GLOBAL | Explore Global Opportunities">
+  <meta property="og:description" content="Practical information for education, careers, digital life and global opportunities.">
+  <meta property="og:url" content="https://shaheenempire-official.github.io/shaheen-global/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SHAHEEN GLOBAL",
+    "url": "https://shaheenempire-official.github.io/shaheen-global/",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "SHAHEEN EMPIRE"
+    }
+  }
+  </script>
+
+  <script type="module" src="app.js"></script>
 </head>
 
 <body>
 
-  <div class="topbar">
-    Explore opportunities. Learn new things. Build your next journey.
+<header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark">S</span>
+    <span>
+      SHAHEEN <b>GLOBAL</b>
+      <small>BY SHAHEEN EMPIRE</small>
+    </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+
+  <nav id="mainNav">
+    <a href="#explore">Explore</a>
+    <a href="#guides">Guides</a>
+    <a href="about.html">About</a>
+    <button class="nav-login" id="openAuth">Sign in</button>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">A smarter way to explore what's next</span>
+
+    <h1>
+      Make your next move
+      <em>with confidence.</em>
+    </h1>
+
+    <p>
+      Clear, practical starting points for education, careers,
+      digital services and opportunities around the world.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn primary" href="#explore">Explore topics ↗</a>
+      <a class="btn secondary" href="#guides">Read useful guides</a>
+    </div>
+
+    <div class="trust-line">
+      ● Independent information · Practical steps · Built for everyone
+    </div>
   </div>
 
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand">SHAHEEN <span>GLOBAL</span></a>
+  <div class="hero-art">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
 
-      <nav class="navlinks" id="navlinks">
-        <a href="#discover">Discover</a>
-        <a href="#categories">Explore</a>
-        <a href="#countries">Countries</a>
-        <a href="#challenge">My Progress</a>
-        <a href="#knowledge">Knowledge</a>
-        <a href="#about">About</a>
-      </nav>
-
-      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
-        ☰ Menu
-      </button>
+    <div class="globe">
+      <div class="globe-lines"></div>
+      <span>SG</span>
     </div>
-  </header>
 
-  <main>
+    <div class="float-card card-a">
+      🌍 <b>Global perspective</b>
+      <small>Explore beyond borders</small>
+    </div>
 
-    <section class="hero">
-      <div class="container">
-        <span class="eyebrow">🌍 YOUR GLOBAL STARTING POINT</span>
+    <div class="float-card card-b">
+      ✦ <b>Clear next steps</b>
+      <small>Less confusion, more clarity</small>
+    </div>
+  </div>
+</section>
 
-        <h1>
-          One World.<br>
-          <span>Every Goal.</span><br>
-          One Journey.
-        </h1>
+<section class="search-section">
+  <div class="search-wrap">
+    <span>⌕</span>
+    <input
+      id="siteSearch"
+      type="search"
+      placeholder="Search education, careers, digital services..."
+      aria-label="Search topics"
+    >
+    <button id="searchButton">Search</button>
+  </div>
+  <p id="searchStatus" aria-live="polite">
+    Start with a topic or explore the collections below.
+  </p>
+</section>
 
+<section class="section" id="explore">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">Explore the possibilities</span>
+      <h2>Find your starting point</h2>
+    </div>
+    <p>Useful categories for decisions that matter.</p>
+  </div>
+
+  <div class="category-grid">
+
+    <a class="category-card" href="education.html">
+      <span class="cat-icon">🎓</span>
+      <h3>Education</h3>
+      <p>Study pathways, scholarships and learning resources.</p>
+      <span class="card-link">Explore education ↗</span>
+    </a>
+
+    <a class="category-card" href="careers.html">
+      <span class="cat-icon">🧭</span>
+      <h3>Careers</h3>
+      <p>Career planning, job-search preparation and skills.</p>
+      <span class="card-link">Explore careers ↗</span>
+    </a>
+
+    <a class="category-card" href="digital-life.html">
+      <span class="cat-icon">💻</span>
+      <h3>Digital Life</h3>
+      <p>Online services, privacy basics and useful tools.</p>
+      <span class="card-link">Explore digital life ↗</span>
+    </a>
+
+    <a class="category-card" href="global-living.html">
+      <span class="cat-icon">🌐</span>
+      <h3>Global Living</h3>
+      <p>Preparation guides for travel and living abroad.</p>
+      <span class="card-link">Explore global living ↗</span>
+    </a>
+
+    <a class="category-card" href="business.html">
+      <span class="cat-icon">📈</span>
+      <h3>Business</h3>
+      <p>Foundations for ideas, planning and digital projects.</p>
+      <span class="card-link">Explore business ↗</span>
+    </a>
+
+    <a class="category-card" href="everyday-guides.html">
+      <span class="cat-icon">✨</span>
+      <h3>Everyday Guides</h3>
+      <p>Simple explanations for common real-world tasks.</p>
+      <span class="card-link">Explore guides ↗</span>
+    </a>
+
+  </div>
+</section>
+
+<section class="feature-band" id="guides">
+
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">The knowledge hub</span>
+      <h2>Helpful guides, made clearer</h2>
+    </div>
+    <a class="text-link" href="everyday-guides.html">View all guides ↗</a>
+  </div>
+
+  <div class="guide-grid" id="guideGrid">
+
+    <article class="guide-card"
+      data-search="scholarship education study application documents">
+
+      <div class="guide-image image-education">🎓</div>
+
+      <div class="guide-body">
+        <span class="tag">EDUCATION</span>
+        <h3>Prepare for a scholarship application</h3>
         <p>
-          Discover useful knowledge, explore global opportunities
-          and organize your next steps. SHAHEEN GLOBAL helps you
-          turn complex goals into clear and manageable journeys.
+          A practical checklist of documents, deadlines
+          and questions to verify before applying.
         </p>
-
-        <div class="actions">
-          <a class="btn primary" href="#discover">Explore the World →</a>
-          <a class="btn" href="#challenge">Start a Journey</a>
-        </div>
-
-        <form class="searchbox" id="searchForm">
-          <input id="searchInput" type="search"
-            placeholder="Search education, jobs, countries, guides..."
-            aria-label="Search website">
-          <button type="submit">Search</button>
-        </form>
-
-        <p id="searchMessage" aria-live="polite"></p>
+        <a href="education.html">Read the guide ↗</a>
       </div>
-    </section>
+    </article>
 
-    <section id="discover">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Discover Your Next Opportunity</h2>
-            <p>Explore useful paths for learning, working and growing.</p>
-          </div>
-          <a href="#categories" class="text-link">Explore all →</a>
-        </div>
+    <article class="guide-card"
+      data-search="career skills resume job interview">
 
-        <div class="grid">
-          <article class="card">
-            <div class="icon">🎓</div>
-            <h3>Education & Scholarships</h3>
-            <p>Explore study pathways, university requirements and scholarship research.</p>
-            <a class="text-link" href="#categories">Explore education →</a>
-          </article>
+      <div class="guide-image image-career">🧭</div>
 
-          <article class="card">
-            <div class="icon">💼</div>
-            <h3>Career & Jobs</h3>
-            <p>Learn about career planning, applications, CV preparation and interviews.</p>
-            <a class="text-link" href="#categories">Explore careers →</a>
-          </article>
-
-          <article class="card">
-            <div class="icon">🌐</div>
-            <h3>Relocation & Life Abroad</h3>
-            <p>Understand international moving processes and official requirements.</p>
-            <a class="text-link" href="#categories">Explore relocation →</a>
-          </article>
-
-          <article class="card">
-            <div class="icon">🚀</div>
-            <h3>Business & Startups</h3>
-            <p>Explore business planning, entrepreneurship and official resources.</p>
-            <a class="text-link" href="#categories">Explore business →</a>
-          </article>
-
-          <article class="card">
-            <div class="icon">🧠</div>
-            <h3>Digital Skills</h3>
-            <p>Build practical knowledge for an increasingly digital world.</p>
-            <a class="text-link" href="#knowledge">Start learning →</a>
-          </article>
-
-          <article class="card">
-            <div class="icon">📚</div>
-            <h3>Global Knowledge</h3>
-            <p>Read practical explanations, research and educational guides.</p>
-            <a class="text-link" href="#knowledge">Read guides →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="categories">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Explore Our Knowledge Hub</h2>
-            <p>Find resources based on your interests.</p>
-          </div>
-        </div>
-
-        <div class="category-bar" id="filters">
-          <button class="chip active" data-filter="all">All</button>
-          <button class="chip" data-filter="education">Education</button>
-          <button class="chip" data-filter="career">Career</button>
-          <button class="chip" data-filter="business">Business</button>
-          <button class="chip" data-filter="digital">Digital Life</button>
-          <button class="chip" data-filter="relocation">Relocation</button>
-        </div>
-
-        <div class="grid" id="guideGrid">
-
-          <article class="card guide" data-category="education">
-            <div class="icon">🎓</div>
-            <h3>Understanding International Scholarships</h3>
-            <p>Learn how scholarship eligibility, deadlines and application requirements work.</p>
-            <span class="text-link">Education guide</span>
-            <button class="chip saveBtn" data-save="scholarships">☆ Save</button>
-          </article>
-
-          <article class="card guide" data-category="career">
-            <div class="icon">💼</div>
-            <h3>Building a Strong CV</h3>
-            <p>Understand CV structure, relevant skills and clear professional presentation.</p>
-            <span class="text-link">Career guide</span>
-            <button class="chip saveBtn" data-save="cv-guide">☆ Save</button>
-          </article>
-
-          <article class="card guide" data-category="business">
-            <div class="icon">📈</div>
-            <h3>Starting a Small Business</h3>
-            <p>Explore business planning, market research and basic registration considerations.</p>
-            <span class="text-link">Business guide</span>
-            <button class="chip saveBtn" data-save="business-guide">☆ Save</button>
-          </article>
-
-          <article class="card guide" data-category="digital">
-            <div class="icon">🔐</div>
-            <h3>Understanding Digital Privacy</h3>
-            <p>Learn about online accounts, personal information and privacy protection.</p>
-            <span class="text-link">Digital guide</span>
-            <button class="chip saveBtn" data-save="privacy-guide">☆ Save</button>
-          </article>
-
-          <article class="card guide" data-category="relocation">
-            <div class="icon">✈️</div>
-            <h3>Planning an International Move</h3>
-            <p>Organize research about documents, accommodation and official requirements.</p>
-            <span class="text-link">Relocation guide</span>
-            <button class="chip saveBtn" data-save="moving-guide">☆ Save</button>
-          </article>
-
-          <article class="card guide" data-category="education">
-            <div class="icon">🌍</div>
-            <h3>Choosing a University Abroad</h3>
-            <p>Compare courses, official admission requirements and total study costs.</p>
-            <span class="text-link">Education guide</span>
-            <button class="chip saveBtn" data-save="university-guide">☆ Save</button>
-          </article>
-
-        </div>
-
-        <p id="noResults" class="empty" hidden>No matching resources found.</p>
-
-        <p style="color:var(--muted);font-size:12px;margin-top:18px">
-          These are introductory resource cards. Detailed, researched articles
-          and official source links will be published as separate pages.
+      <div class="guide-body">
+        <span class="tag">CAREERS</span>
+        <h3>Build a stronger career plan</h3>
+        <p>
+          Turn a broad career goal into manageable
+          research and learning steps.
         </p>
+        <a href="careers.html">Read the guide ↗</a>
       </div>
-    </section>
+    </article>
 
-    <section>
-      <div class="container">
-        <div class="feature">
-          <div>
-            <span class="eyebrow">FEATURED EXPERIENCE</span>
-            <h2>Your Next Journey Starts Here.</h2>
-            <p>
-              Turn a big goal into smaller steps. Research your options,
-              organize requirements and track your personal progress.
-            </p>
-            <a class="btn primary" href="#challenge">Explore the Journey Planner →</a>
-          </div>
-          <div class="feature-art">🌍</div>
-        </div>
-      </div>
-    </section>
+    <article class="guide-card"
+      data-search="digital privacy account security online">
 
-    <section id="countries">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Explore the World</h2>
-            <p>Start exploring country-specific information.</p>
-          </div>
-        </div>
+      <div class="guide-image image-digital">🔐</div>
 
-        <div class="grid">
-          <a class="card country" href="#knowledge">
-            <div class="icon">🇺🇸</div>
-            <h3>United States</h3>
-            <p>Education, careers and public resources.</p>
-          </a>
-
-          <a class="card country" href="#knowledge">
-            <div class="icon">🇬🇧</div>
-            <h3>United Kingdom</h3>
-            <p>Study, work and life information.</p>
-          </a>
-
-          <a class="card country" href="#knowledge">
-            <div class="icon">🇨🇦</div>
-            <h3>Canada</h3>
-            <p>Learning and relocation research.</p>
-          </a>
-
-          <a class="card country" href="#knowledge">
-            <div class="icon">🇦🇺</div>
-            <h3>Australia</h3>
-            <p>Education and career resources.</p>
-          </a>
-
-          <a class="card country" href="#knowledge">
-            <div class="icon">🇵🇰</div>
-            <h3>Pakistan</h3>
-            <p>Local opportunities and services.</p>
-          </a>
-
-          <a class="card country" href="#knowledge">
-            <div class="icon">🇩🇪</div>
-            <h3>Germany</h3>
-            <p>Study and professional pathways.</p>
-          </a>
-        </div>
-
-        <p style="color:var(--muted);font-size:12px;margin-top:14px">
-          Country pages are planned. Always check current requirements
-          with the relevant official institution.
+      <div class="guide-body">
+        <span class="tag">DIGITAL LIFE</span>
+        <h3>Improve your everyday online safety</h3>
+        <p>
+          Understand account security, privacy settings
+          and safer digital habits.
         </p>
+        <a href="digital-life.html">Read the guide ↗</a>
       </div>
-    </section>
+    </article>
 
-    <section id="challenge">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Your 7-Day Growth Challenge</h2>
-            <p>A simple personal learning and planning activity.</p>
-          </div>
-        </div>
+  </div>
+</section>
 
-        <div class="challenge">
-          <h3>Build Your Next Step</h3>
-          <p style="color:var(--muted)">
-            Complete these activities at your own pace.
-            Your progress is stored in this browser.
-          </p>
+<section class="section country-section">
 
-          <div class="progress">
-            <div class="progress-bar" id="progressBar"></div>
-          </div>
+  <div class="country-copy">
+    <span class="eyebrow">Think globally</span>
 
-          <strong id="progressText">0 of 7 activities completed</strong>
+    <h2>
+      Different places.
+      <em>Different pathways.</em>
+    </h2>
 
-          <div class="challenge-list" id="challengeList">
-            <label><input type="checkbox"> Write down one important goal.</label>
-            <label><input type="checkbox"> Research one reliable official source.</label>
-            <label><input type="checkbox"> Identify the requirements.</label>
-            <label><input type="checkbox"> Create a personal checklist.</label>
-            <label><input type="checkbox"> Learn one useful new skill.</label>
-            <label><input type="checkbox"> Review your progress.</label>
-            <label><input type="checkbox"> Plan your next action.</label>
-          </div>
+    <p>
+      Rules, eligibility and opportunities vary by country.
+      Always confirm important details with the official
+      authority before making a decision.
+    </p>
 
-          <button class="btn primary" id="resetChallenge">Reset progress</button>
-        </div>
-      </div>
-    </section>
+    <a class="btn secondary" href="global-living.html">
+      Explore global living
+    </a>
+  </div>
 
-    <section id="knowledge">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Daily Knowledge</h2>
-            <p>Short lessons that make complex topics easier to understand.</p>
-          </div>
-        </div>
+  <div class="country-panel">
+    <div class="country-globe">🌍</div>
 
-        <div class="grid">
-          <article class="card">
-            <div class="icon">🌐</div>
-            <h3>How to Verify an Official Website</h3>
-            <p>Learn to distinguish official domains, authentic contact information and misleading websites.</p>
-          </article>
-
-          <article class="card">
-            <div class="icon">📄</div>
-            <h3>Understanding Application Requirements</h3>
-            <p>Learn how to read eligibility criteria, deadlines and supporting document instructions.</p>
-          </article>
-
-          <article class="card">
-            <div class="icon">🧭</div>
-            <h3>How to Plan a Long-Term Goal</h3>
-            <p>Break a complicated goal into practical milestones and manageable actions.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="daily-box">
-          <span class="eyebrow">A USEFUL REMINDER</span>
-          <h3>Small Steps Create Real Progress.</h3>
-          <p>
-            Before following an online opportunity, check its source,
-            understand its requirements and make informed decisions.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Frequently Asked Questions</h2>
-            <p>Learn more about SHAHEEN GLOBAL.</p>
-          </div>
-        </div>
-
-        <details class="faq">
-          <summary>What is SHAHEEN GLOBAL?</summary>
-          <p>It is a global information and journey-planning platform
-          designed to help people explore education, career, business
-          and digital life resources.</p>
-        </details>
-
-        <details class="faq">
-          <summary>Is the platform free?</summary>
-          <p>The initial public information and basic website experience
-          are intended to be free. Future premium features may be introduced.</p>
-        </details>
-
-        <details class="faq">
-          <summary>Does SHAHEEN GLOBAL provide official government decisions?</summary>
-          <p>No. It provides educational information and links to relevant
-          official sources. Decisions are made by the relevant authorities.</p>
-        </details>
-
-        <details class="faq">
-          <summary>Can I use it from another country?</summary>
-          <p>The platform is designed for a worldwide audience.
-          Country-specific coverage will expand over time.</p>
-        </details>
-
-        <details class="faq">
-          <summary>How can I suggest an improvement?</summary>
-          <p>Use the contact information published by the website
-          when its support channel becomes available.</p>
-        </details>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="container">
-        <div class="newsletter">
-          <span class="eyebrow">SHAHEEN EMPIRE PROJECT</span>
-          <h2>Make Your Next Move With Clarity.</h2>
-          <p>
-            Explore knowledge, discover opportunities and build
-            a clearer path toward your goals.
-          </p>
-          <a href="#discover" class="btn primary">Start Exploring →</a>
-          <small>No registration required to explore this homepage.</small>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-
-        <div>
-          <a href="#" class="brand">SHAHEEN <span>GLOBAL</span></a>
-          <p style="margin-top:15px;max-width:360px">
-            A global platform for knowledge, opportunities and
-            organized life journeys.
-          </p>
-          <p style="margin-top:12px">A SHAHEEN EMPIRE project.</p>
-        </div>
-
-        <div>
-          <h3>Explore</h3>
-          <a href="#discover">Discover</a>
-          <a href="#categories">Knowledge Hub</a>
-          <a href="#countries">Countries</a>
-          <a href="#challenge">Growth Challenge</a>
-        </div>
-
-        <div>
-          <h3>Information</h3>
-          <a href="#about">About Us</a>
-          <a href="contact.html">Contact</a>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms of Service</a>
-          <a href="cookies.html">Cookie Policy</a>
-        </div>
-
-      </div>
-
-      <div class="copyright">
-        <p>© <span id="year"></span> SHAHEEN GLOBAL. All rights reserved.</p>
-        <p>Independent information platform. Not affiliated with any government.</p>
-      </div>
+    <div class="country-note">
+      <b>Research before you decide</b>
+      <p>
+        Compare official requirements, costs, timelines
+        and eligibility—not just headlines.
+      </p>
     </div>
-  </footer>
 
-  <script>
-    const menuBtn = document.getElementById("menuBtn");
-    const navlinks = document.getElementById("navlinks");
+    <div class="country-pills">
+      <span>Education</span>
+      <span>Work</span>
+      <span>Travel</span>
+      <span>Digital services</span>
+    </div>
+  </div>
 
-    menuBtn.addEventListener("click", () => {
-      navlinks.classList.toggle("open");
-    });
+</section>
 
-    navlinks.querySelectorAll("a").forEach(link => {
-      link.addEventListener("click", () => {
-        navlinks.classList.remove("open");
-      });
-    });
+<section class="newsletter" id="about">
 
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+  <div>
+    <span class="eyebrow">About SHAHEEN GLOBAL</span>
 
-    // Category filtering
-    const filters = document.querySelectorAll("[data-filter]");
-    const guides = document.querySelectorAll(".guide");
-    const noResults = document.getElementById("noResults");
+    <h2>
+      Useful information.
+      <em>Better-informed choices.</em>
+    </h2>
 
-    function filterGuides(category) {
-      let count = 0;
+    <p>
+      SHAHEEN GLOBAL is an information project by
+      SHAHEEN EMPIRE. Our aim is to make complex topics
+      easier to understand with clear, responsible
+      starting points.
+    </p>
+  </div>
 
-      guides.forEach(card => {
-        const match =
-          category === "all" ||
-          card.dataset.category === category;
+  <div class="newsletter-card">
+    <div class="newsletter-icon">✦</div>
+    <h3>Save your useful guides</h3>
+    <p>Sign in to keep a personal list of guides you want to revisit.</p>
+    <button class="btn primary" id="openAuth2">
+      Create a free account
+    </button>
+    <small>Your saved list is private to your account.</small>
+  </div>
 
-        card.hidden = !match;
-        if (match) count++;
-      });
+</section>
 
-      noResults.hidden = count !== 0;
-    }
+</main>
 
-    filters.forEach(btn => {
-      btn.addEventListener("click", () => {
-        filters.forEach(item => item.classList.remove("active"));
-        btn.classList.add("active");
-        filterGuides(btn.dataset.filter);
-      });
-    });
+<footer class="site-footer">
 
-    // Search
-    const searchForm = document.getElementById("searchForm");
-    const searchInput = document.getElementById("searchInput");
-    const searchMessage = document.getElementById("searchMessage");
+  <div class="footer-top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">S</span>
+      <span>
+        SHAHEEN <b>GLOBAL</b>
+        <small>BY SHAHEEN EMPIRE</small>
+      </span>
+    </a>
 
-    searchForm.addEventListener("submit", event => {
-      event.preventDefault();
+    <p>Explore clearly. Decide confidently.</p>
+  </div>
 
-      const query = searchInput.value.trim().toLowerCase();
+  <div class="footer-links">
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms</a>
+    <a href="cookies.html">Cookies</a>
+  </div>
 
-      if (!query) {
-        searchMessage.textContent = "Please enter a search term.";
-        return;
-      }
+  <p class="copyright">
+    © <span id="year"></span> SHAHEEN EMPIRE.
+    All rights reserved.
+  </p>
 
-      let count = 0;
+</footer>
 
-      guides.forEach(card => {
-        const match = card.textContent.toLowerCase().includes(query);
-        card.hidden = !match;
-        if (match) count++;
-      });
+<!-- Authentication dialog -->
+<div class="modal-backdrop" id="authModal" hidden>
 
-      filters.forEach(item => item.classList.remove("active"));
+  <section class="auth-modal" role="dialog" aria-modal="true">
 
-      document.getElementById("categories").scrollIntoView();
+    <button class="modal-close" id="closeAuth" aria-label="Close">×</button>
 
-      searchMessage.textContent =
-        count + " matching resource(s) found.";
+    <span class="eyebrow">YOUR SHAHEEN GLOBAL ACCOUNT</span>
 
-      noResults.hidden = count !== 0;
-    });
+    <h2 id="authTitle">Welcome back</h2>
 
-    // Saved resources
-    function getSaved() {
-      try {
-        return JSON.parse(
-          localStorage.getItem("shaheen_saved") || "[]"
-        );
-      } catch {
-        return [];
-      }
-    }
+    <p class="auth-subtitle">
+      Sign in to save guides to your personal list.
+    </p>
 
-    function updateSaveButtons() {
-      const saved = getSaved();
+    <div class="auth-tabs">
+      <button class="active" data-mode="signin">Sign in</button>
+      <button data-mode="signup">Create account</button>
+    </div>
 
-      document.querySelectorAll(".saveBtn").forEach(btn => {
-        const isSaved = saved.includes(btn.dataset.save);
-        btn.textContent = isSaved ? "★ Saved" : "☆ Save";
-      });
-    }
+    <form id="authForm">
 
-    document.querySelectorAll(".saveBtn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const id = btn.dataset.save;
-        let saved = getSaved();
+      <label id="nameLabel" hidden>
+        Full name
+        <input id="authName" type="text" autocomplete="name" maxlength="70">
+      </label>
 
-        if (saved.includes(id)) {
-          saved = saved.filter(item => item !== id);
-        } else {
-          saved.push(id);
-        }
+      <label>
+        Email address
+        <input id="authEmail" type="email" autocomplete="email" required>
+      </label>
 
-        try {
-          localStorage.setItem("shaheen_saved", JSON.stringify(saved));
-          updateSaveButtons();
-        } catch {
-          alert("Browser storage is unavailable.");
-        }
-      });
-    });
+      <label>
+        Password
+        <input id="authPassword" type="password"
+          autocomplete="current-password" minlength="6" required>
+      </label>
 
-    updateSaveButtons();
+      <button class="btn primary full" type="submit" id="authSubmit">
+        Sign in
+      </button>
 
-    // Seven day challenge
-    const challengeBoxes =
-      document.querySelectorAll("#challengeList input");
+    </form>
 
-    const progressBar = document.getElementById("progressBar");
-    const progressText = document.getElementById("progressText");
+    <button class="google-btn" id="googleSignIn">
+      <span>G</span> Continue with Google
+    </button>
 
-    function updateProgress() {
-      const completed = [...challengeBoxes]
-        .filter(box => box.checked).length;
+    <button class="forgot-btn" id="forgotPassword">
+      Forgot password?
+    </button>
 
-      const percentage = (completed / challengeBoxes.length) * 100;
+    <p class="auth-message" id="authMessage" aria-live="polite"></p>
 
-      progressBar.style.width = percentage + "%";
+    <div class="account-panel" id="accountPanel" hidden>
+      <p id="accountEmail"></p>
+      <button class="btn secondary full" id="signOut">Sign out</button>
+    </div>
 
-      progressText.textContent =
-        completed + " of 7 activities completed";
+    <small>
+      By continuing, you agree to our
+      <a href="terms.html">Terms</a> and
+      <a href="privacy.html">Privacy Policy</a>.
+    </small>
 
-      try {
-        localStorage.setItem(
-          "shaheen_challenge",
-          JSON.stringify(
-            [...challengeBoxes].map(box => box.checked)
-          )
-        );
-      } catch {}
-    }
-
-    try {
-      const savedProgress = JSON.parse(
-        localStorage.getItem("shaheen_challenge") || "null"
-      );
-
-      if (Array.isArray(savedProgress)) {
-        challengeBoxes.forEach((box, index) => {
-          box.checked = savedProgress[index] === true;
-        });
-      }
-    } catch {}
-
-    challengeBoxes.forEach(box => {
-      box.addEventListener("change", updateProgress);
-    });
-
-    document.getElementById("resetChallenge")
-      .addEventListener("click", () => {
-        challengeBoxes.forEach(box => box.checked = false);
-        updateProgress();
-      });
-
-    updateProgress();
-  </script>
+  </section>
+</div>
 
 </body>
 </html>
